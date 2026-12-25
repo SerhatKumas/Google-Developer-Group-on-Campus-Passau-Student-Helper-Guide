@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "kind": "sponsored-place",
+  "slug": "example-partner-bistro",
+  "locale": "de",
+  "category": "food",
+  "title": "Beispiel-Partnerbistro mit Studierendenrabatt",
+  "priceTier": "moderate",
+  "sponsored": true,
+  "compensated": true,
+  "sponsor": "Example Partner Bistro",
+  "disclosure": { "en": "Sponsored", "de": "Gesponsert" },
+  "terms": "Synthetic example listing. No real sponsorship or discount.",
+  "websiteUrl": "https://bistro.example.invalid/student-menu",
+  "startsAt": "2027-01-01T08:00:00Z",
+  "endsAt": "2027-01-31T18:00:00Z",
+  "revision": 2,
+  "approval": { "role": "partnership-reviewer", "revision": 2 }
+}

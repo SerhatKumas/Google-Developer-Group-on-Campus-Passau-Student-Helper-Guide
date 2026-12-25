@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "kind": "place",
+  "slug": "example-affordable-campus-cafe",
+  "locale": "en",
+  "category": "food",
+  "title": "Example affordable campus lunch spot",
+  "priceTier": "budget",
+  "sponsored": false,
+  "websiteUrl": "https://cafe.example.invalid/menu",
+  "revision": 1,
+  "approval": { "role": "guide-reviewer", "revision": 1 },
+  "media": {
+    "credit": "Synthetic fixture",
+    "alt": "Illustration of an example student cafe",
+    "rightsVerified": true
+  }
+}

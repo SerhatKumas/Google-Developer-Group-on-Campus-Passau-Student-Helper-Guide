@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "kind": "guide",
+  "slug": "example-city-registration-checklist",
+  "locale": "en",
+  "category": "bureaucracy",
+  "title": "Example city address registration (Anmeldung) checklist",
+  "revision": 1,
+  "approval": { "role": "guide-reviewer", "revision": 1 },
+  "officialSourceUrl": "https://city.example.invalid/anmeldung-info",
+  "officialDisclaimer": true,
+  "lastVerifiedAt": "2026-10-01T09:00:00Z",
+  "reviewDueAt": "2027-04-01T09:00:00Z",
+  "media": {
+    "credit": "Synthetic fixture",
+    "alt": "Illustration of an example registration checklist",
+    "rightsVerified": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "gdg-on-campus-passau-student-helper-guide",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "audit": "node scripts/audit-rules.mjs",
+    "audit:full": "node scripts/audit-rules.mjs",
+    "audit:git": "node scripts/audit-rules.mjs git",
+    "audit:gov": "node scripts/audit-rules.mjs gov",
+    "audit:use-cases": "node scripts/audit-rules.mjs use-cases",
+    "audit:skills": "node scripts/audit-rules.mjs skills",
+    "audit:content": "node scripts/audit-rules.mjs content",
+    "check:freshness": "node scripts/check-freshness.mjs",
+    "lint": "node scripts/lint.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  }
+}

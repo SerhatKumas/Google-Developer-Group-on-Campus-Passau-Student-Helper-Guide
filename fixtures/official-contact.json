@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "kind": "contact",
+  "slug": "example-student-service-desk",
+  "locale": "de",
+  "category": "bureaucracy",
+  "title": "Beispiel-Servicestelle für Studierende",
+  "officeName": "Example Institutional Desk",
+  "publicDeskNote": "Synthetic institutional desk reference only — verify hours on the official page.",
+  "revision": 1,
+  "approval": { "role": "guide-reviewer", "revision": 1 },
+  "officialSourceUrl": "https://university.example.invalid/service-desk",
+  "officialDisclaimer": true,
+  "lastVerifiedAt": "2026-10-15T09:00:00Z",
+  "reviewDueAt": "2027-04-15T09:00:00Z"
+}
