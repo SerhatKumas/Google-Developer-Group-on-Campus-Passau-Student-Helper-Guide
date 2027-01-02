@@ -1,6 +1,6 @@
 # Student information library
 
-Proposed for review. The owner and reviewers are not assigned yet.
+Approved on 30 December 2026. Owner: Jansi Ethirajan (@jansiethirajan12). Category reviewers are not assigned yet.
 
 ## Why we need this
 
